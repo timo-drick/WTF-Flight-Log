@@ -69,8 +69,8 @@ import de.drick.flightlog.ui.components.SrtOverlayView
 import de.drick.flightlog.ui.components.VideoPlayer
 import de.drick.flightlog.ui.mockLogItem
 import de.drick.wtf_osd.FontVariant
-import io.github.kdroidfilter.composemediaplayer.InitialPlayerState
-import io.github.kdroidfilter.composemediaplayer.rememberVideoPlayerState
+import dev.nucleusframework.mediaplayer.InitialPlayerState
+import dev.nucleusframework.mediaplayer.rememberVideoPlayerState
 import wtfflightlog.mainui.generated.resources.Res
 import wtfflightlog.mainui.generated.resources.preview_map
 import kotlinx.coroutines.delay

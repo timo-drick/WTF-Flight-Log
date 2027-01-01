@@ -1,9 +1,9 @@
 package de.drick.flightlog
 
-import androidx.compose.ui.window.Window
-import androidx.compose.ui.window.application
+import dev.nucleusframework.application.Window
+import dev.nucleusframework.application.nucleusApplication
 
-fun main() = application {
+fun main(args: Array<String>) = nucleusApplication(args) {
     Window(
         onCloseRequest = ::exitApplication,
         title = "FlightLog",

@@ -26,8 +26,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import de.drick.flightlog.ui.icons.IconSpeed
 import de.drick.flightlog.ui.icons.MaterialIconsFullscreen
-import io.github.kdroidfilter.composemediaplayer.PreviewableVideoPlayerState
-import io.github.kdroidfilter.composemediaplayer.VideoPlayerState
+import dev.nucleusframework.mediaplayer.PreviewableVideoPlayerState
+import dev.nucleusframework.mediaplayer.VideoPlayerState
 
 @Preview(widthDp = 400, heightDp = 400)
 @Composable

@@ -50,7 +50,11 @@ kotlin {
     android {
         namespace = "de.drick.flightloglib"
         minSdk = libs.versions.android.minSdk.get().toInt()
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(libs.versions.android.compileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+            }
+        }
         androidResources {
             enable = true
         }
@@ -73,7 +77,7 @@ kotlin {
                 implementation(project(":libs:file_handling"))
                 implementation(libs.compose.tilemap)
 
-                implementation(libs.kdroidfilter.compose.mediaplayer)
+                implementation(libs.nucleus.media.player)
                 implementation(libs.kdroidfilter.platformtools.darkmodedetector)
 
                 implementation(libs.kotlinx.serialization.json)

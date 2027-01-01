@@ -4,6 +4,7 @@ import nl.littlerobots.vcu.plugin.versionCatalogUpdate
 plugins {
     alias(libs.plugins.kotlinMultiplatform) apply false
     alias(libs.plugins.composeMultiplatform) apply false
+    alias(libs.plugins.nucleus) apply false
     alias(libs.plugins.composeCompiler) apply false
     alias(libs.plugins.androidApplication) apply false
     alias(libs.plugins.androidMultiplatformLibrary) apply false
@@ -17,6 +18,7 @@ versionCatalogUpdate {
     versionSelector(VersionSelectors.PREFER_STABLE)
     keep {
         versions.add("android-compileSdk")
+        versions.add("android-compileSdkMinor")
         versions.add("android-minSdk")
     }
     pin {

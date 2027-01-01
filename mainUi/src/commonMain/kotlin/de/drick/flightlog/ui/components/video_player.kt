@@ -10,9 +10,9 @@ import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.tooling.preview.Preview
 import wtfflightlog.mainui.generated.resources.Res
 import wtfflightlog.mainui.generated.resources.video_thumb1
-import io.github.kdroidfilter.composemediaplayer.PreviewableVideoPlayerState
-import io.github.kdroidfilter.composemediaplayer.VideoPlayerState
-import io.github.kdroidfilter.composemediaplayer.VideoPlayerSurface
+import dev.nucleusframework.mediaplayer.PreviewableVideoPlayerState
+import dev.nucleusframework.mediaplayer.VideoPlayerState
+import dev.nucleusframework.mediaplayer.VideoPlayerSurface
 import org.jetbrains.compose.resources.painterResource
 
 @Preview(widthDp = 400, heightDp = 400)

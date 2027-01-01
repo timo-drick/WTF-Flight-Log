@@ -66,7 +66,7 @@ import de.drick.wtf_osd.extractFlightData
 import de.drick.wtf_osd.loadOsdFont
 import de.drick.wtf_osd.parseOsdFile
 import de.drick.wtf_osd.parseSrtFile
-import io.github.kdroidfilter.composemediaplayer.rememberVideoPlayerState
+import dev.nucleusframework.mediaplayer.rememberVideoPlayerState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
@@ -369,5 +369,3 @@ fun LogItemDetailPane(
         }
     }
 }
-
-
